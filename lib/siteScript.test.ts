@@ -41,7 +41,7 @@ test('submitted values cannot become spreadsheet formulas', () => {
   // The row builder must route every submitted value through the guard.
   assert.match(src, /return textOnly\(fields\[key\] !== undefined/);
 
-  // Behavioural check on the emitted helper itself.
+  // Behavioral check on the emitted helper itself.
   const fn = src.match(/function textOnly[\s\S]*?\n}/)?.[0];
   assert.ok(fn, 'textOnly should be present in the generated script');
   const textOnly = new Function(`${fn}; return textOnly;`)() as (v: string) => string;

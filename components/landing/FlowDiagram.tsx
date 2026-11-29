@@ -5,7 +5,7 @@ import { FileText, ArrowRight, Mail } from 'lucide-react';
 import { GoogleSheetsIcon } from '@/components/google-icons';
 
 /**
- * The signature hero illustration: a submission travelling from a form, into a
+ * The signature hero illustration: a submission traveling from a form, into a
  * Google Sheet row, and out as an email notification. Pure inline SVG/markup +
  * Motion — no raster assets. Reduced-motion users get the static composition
  * (the global media query freezes the looping pieces).

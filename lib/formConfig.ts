@@ -19,7 +19,7 @@ export function toFieldKey(label: string): string {
 //  - each value is capped at 80 characters, the whole subject at 200
 //  - control characters (CR, LF, tab, U+2028/9) become spaces, so a submitted
 //    value can't inject email headers or break the subject line
-//  - a template with no tags keeps its old behaviour exactly, apart from the
+//  - a template with no tags keeps its old behavior exactly, apart from the
 //    control-character scrub
 //  - an empty result falls back to the default subject
 //

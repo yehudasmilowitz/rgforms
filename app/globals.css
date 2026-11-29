@@ -317,7 +317,7 @@ body::after {
 }
 
 /* Pill / eyebrow chip */
-/* Vendored brand marks (components/brand-icons.tsx) carry their official colour
+/* Vendored brand marks (components/brand-icons.tsx) carry their official color
    as a CSS var so a dark-mode swap is possible — inline styles can't do that. */
 .brand-glyph { color: var(--brand-hex); }
 html.dark .brand-glyph { color: var(--brand-hex-dark, var(--brand-hex)); }
@@ -342,7 +342,7 @@ html.dark .brand-glyph { color: var(--brand-hex-dark, var(--brand-hex)); }
 .brand-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; border-radius: var(--radius-md); }
 
 /* Overlapping avatar group (hero) — the tiles sit over the animated mesh, so
-   they separate with their own border and shadow rather than a ground-coloured
+   they separate with their own border and shadow rather than a ground-colored
    ring, which would read as a halo against the tint. */
 .stack-avatar {
   display: grid;

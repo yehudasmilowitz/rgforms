@@ -18,7 +18,7 @@ export default function NavAuthButton() {
       const { user, accessToken } = await signIn(clientId);
       dispatch({ type: 'SIGN_IN', payload: { user, accessToken } });
     } catch {
-      /* user cancelled or popup blocked — silent in nav */
+      /* user canceled or popup blocked — silent in nav */
     } finally {
       setLoading(false);
     }
