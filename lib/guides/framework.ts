@@ -214,7 +214,7 @@ import ContactForm from '../components/ContactForm.astro';
           },
           {
             title: 'Create the partial',
-            body: "This is the whole form — markup, behaviour and the honeypot, in one file.",
+            body: "This is the whole form — markup, behavior and the honeypot, in one file.",
             code: {
               lang: 'html',
               label: 'layouts/partials/contact-form.html',

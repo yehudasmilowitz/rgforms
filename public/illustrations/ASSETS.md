@@ -27,7 +27,7 @@ clear focal idea, lots of negative space.
 
 **Strict palette (overall purple):** primary violet `#8771FF`, deep indigo
 `#532BC7`, fuchsia accent `#D946EF`, warm-white / cream `#FAF8FF`, ink `#241640`,
-soft grey `#C9C3E0`, with Sheets-green `#34A853` used sparingly as the "data"
+soft gray `#C9C3E0`, with Sheets-green `#34A853` used sparingly as the "data"
 accent. No text, letters, or labels anywhere; no photorealism, no logos, no human
 faces.
 
@@ -51,7 +51,7 @@ generator as-is (or flatten the `desc` fields into a paragraph).
   "compositional_deconstruction": {
     "background": "A solid flat uniform mint-green (#00B140) background, edge-to-edge, no gradient or glow. Clean minimalist isometric perspective. Subjects float with only soft self-shadows — no shadows cast on the background.",
     "elements": [
-      { "type": "obj", "desc": "A large isometric contact-form panel on the left, smooth glassy cream-white (#FAF8FF) gradient surface with a subtle violet (#8771FF) glow along its lower edge, containing several blank input fields drawn as thin light-grey (#C9C3E0) rounded outlines, no text or labels." },
+      { "type": "obj", "desc": "A large isometric contact-form panel on the left, smooth glassy cream-white (#FAF8FF) gradient surface with a subtle violet (#8771FF) glow along its lower edge, containing several blank input fields drawn as thin light-gray (#C9C3E0) rounded outlines, no text or labels." },
       { "type": "obj", "desc": "A large isometric spreadsheet panel on the right, cream-white gradient surface tilted slightly, holding a grid of rows and columns, with one single row cell highlighted in Sheets-green (#34A853) to read as a new submission landing, no text or labels." },
       { "type": "obj", "desc": "A short glowing purple (#8771FF → #D946EF) connector arc looping from the form panel to the spreadsheet panel, conveying data flowing from one to the other, with a soft bright glow." },
       { "type": "obj", "desc": "A small solid warm-white sphere floating in the upper-left." },
@@ -70,7 +70,7 @@ generator as-is (or flatten the `desc` fields into a paragraph).
   "compositional_deconstruction": {
     "background": "A solid flat uniform mint-green (#00B140) background, edge-to-edge, no gradient or glow. Clean minimalist isometric perspective. Subject floats with only a soft self-shadow — no shadow cast on the background.",
     "elements": [
-      { "type": "obj", "desc": "A single isometric contact-form panel centered, smooth glassy cream-white (#FAF8FF) gradient surface with a subtle violet (#8771FF) glow, containing blank input fields as thin light-grey (#C9C3E0) rounded outlines, no text or labels." },
+      { "type": "obj", "desc": "A single isometric contact-form panel centered, smooth glassy cream-white (#FAF8FF) gradient surface with a subtle violet (#8771FF) glow, containing blank input fields as thin light-gray (#C9C3E0) rounded outlines, no text or labels." },
       { "type": "obj", "desc": "A small glossy Sheets-green (#34A853) 'online' status dot with a soft green glow on the corner of the panel." },
       { "type": "obj", "desc": "One or two thin glowing purple (#8771FF) motion / speed lines trailing the panel to suggest fast activation." },
       { "type": "obj", "desc": "A small solid warm-white sphere floating in the upper-left." },

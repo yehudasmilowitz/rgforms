@@ -5,7 +5,7 @@ import type { CSSProperties, SVGProps } from 'react';
  * so the build carries no icon dependency. Do NOT hand-draw or edit these
  * paths — regenerate them from the package if a brand changes its mark.
  *
- * `hex` is the official brand colour; `darkHex` overrides it where the mark is
+ * `hex` is the official brand color; `darkHex` overrides it where the mark is
  * near-black and would disappear on our dark surfaces.
  */
 
@@ -69,7 +69,7 @@ export const BRAND_ICONS = {
 export type BrandIconKey = keyof typeof BRAND_ICONS;
 
 /**
- * Renders one vendored mark. The colour itself comes from the .brand-glyph rule
+ * Renders one vendored mark. The color itself comes from the .brand-glyph rule
  * in globals.css, which picks --brand-hex or --brand-hex-dark per theme —
  * inline styles can't express a dark-mode variant on their own.
  */

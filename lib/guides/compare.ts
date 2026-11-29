@@ -177,7 +177,7 @@ export const COMPARE_GUIDES: Guide[] = [
       {
         type: 'callout',
         tone: 'success',
-        heading: 'You can have both behaviours',
+        heading: 'You can have both behaviors',
         body: [
           "Turning on email notifications in RG Forms gives you the FormSubmit experience — a message in your inbox for every submission, with the sender’s address as reply-to — while the row still lands in your sheet. The email is the notification; the sheet is the record.",
         ],
@@ -317,7 +317,7 @@ export const COMPARE_GUIDES: Guide[] = [
           ['What it is', 'A form builder that hosts the form', 'A backend for a form you build'],
           ['Who designs the form', 'Google, from your questions', 'You, in your own HTML and CSS'],
           ['How it appears on your site', 'An iframe embed, or a link out', 'Native markup — it is part of your page'],
-          ['Styling control', 'Theme colour, font and header image', 'Complete — it is your CSS'],
+          ['Styling control', 'Theme color, font and header image', 'Complete — it is your CSS'],
           ['Question types', 'Rich: multiple choice, grids, file upload, scales, sections, branching', 'Text, email, tel, textarea, select'],
           ['File uploads', 'Yes, for signed-in Google users', 'No'],
           ['Where responses go', 'A linked Google Sheet', 'A Google Sheet in your Drive'],
@@ -347,7 +347,7 @@ export const COMPARE_GUIDES: Guide[] = [
         type: 'prose',
         heading: 'Where RG Forms is clearly better',
         body: [
-          "**When the form is part of your site.** Your fonts, your spacing, your colours, your validation, your success message — no iframe, no visual seam, no jump to a Google-branded page.",
+          "**When the form is part of your site.** Your fonts, your spacing, your colors, your validation, your success message — no iframe, no visual seam, no jump to a Google-branded page.",
           "**When you care about conversion.** A native form on the page consistently outperforms an embed that looks like it belongs to a different website.",
           "**When you want in-page success states.** Submit, see “Thanks — we’ll be in touch”, stay exactly where you were. No redirect, no reload.",
           "**When it’s a client site.** “Contact form” and “Google Form embed” are different deliverables, and clients can tell.",
@@ -371,7 +371,7 @@ export const COMPARE_GUIDES: Guide[] = [
     faq: [
       {
         q: 'Can I style a Google Form to match my site?',
-        a: 'You can set a theme colour, a font and a header image. You can’t restyle the layout, the buttons or the surrounding chrome — it stays recognisably a Google Form.',
+        a: 'You can set a theme color, a font and a header image. You can’t restyle the layout, the buttons or the surrounding chrome — it stays recognizably a Google Form.',
       },
       {
         q: 'Do both put data in the same kind of sheet?',

@@ -110,12 +110,12 @@ export default function SiteSelect() {
   const [error, setError]             = useState('');
 
   useEffect(() => {
-    let cancelled = false;
+    let canceled = false;
     setLoading(true);
     listSites(token)
-      .then((result) => { if (!cancelled) { setSites(result); setLoading(false); } })
-      .catch(() => { if (!cancelled) setLoading(false); });
-    return () => { cancelled = true; };
+      .then((result) => { if (!canceled) { setSites(result); setLoading(false); } })
+      .catch(() => { if (!canceled) setLoading(false); });
+    return () => { canceled = true; };
   }, [token]);
 
   async function handleOpen(site: SiteSummary) {

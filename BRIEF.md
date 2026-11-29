@@ -338,7 +338,7 @@ This is the only environment variable. It is `NEXT_PUBLIC_` (embedded in client 
 - CAPTCHA / spam protection (users can add to their own embed)
 - Form editing after creation
 - Webhook / Zapier integrations
-- White-labelling
+- White-labeling
 
 ---
 

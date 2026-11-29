@@ -32,12 +32,12 @@ export default function TestFormDialog({ tab, scriptUrl, captcha, onClose }: Pro
   // Load the Turnstile script + render the widget when captcha is active.
   useEffect(() => {
     if (!captchaActive) return;
-    let cancelled = false;
+    let canceled = false;
 
     function render() {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const ts = (window as any).turnstile;
-      if (!ts || !widgetRef.current || cancelled) return;
+      if (!ts || !widgetRef.current || canceled) return;
       widgetRef.current.innerHTML = '';
       ts.render(widgetRef.current, {
         sitekey:    captcha!.siteKey,
@@ -60,9 +60,9 @@ export default function TestFormDialog({ tab, scriptUrl, captcha, onClose }: Pro
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         if ((window as any).turnstile) { clearInterval(t); render(); }
       }, 200);
-      return () => { cancelled = true; clearInterval(t); };
+      return () => { canceled = true; clearInterval(t); };
     }
-    return () => { cancelled = true; };
+    return () => { canceled = true; };
   }, [captchaActive, captcha]);
 
   function handleChange(key: string, value: string) {

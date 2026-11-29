@@ -14,7 +14,7 @@ interface AssetSlotProps {
   ratio?: string;
   /**
    * Drop-in path under /public (e.g. "/illustrations/speed.png"). While the file
-   * doesn't exist the <img> errors and the labelled placeholder shows; the moment
+   * doesn't exist the <img> errors and the labeled placeholder shows; the moment
    * the real art is dropped at this path it renders automatically — zero code change.
    */
   src?: string;

@@ -62,7 +62,7 @@ export function requestAccessToken(clientId: string): Promise<string> {
       if (popup.closed) {
         clearInterval(closedCheck);
         window.removeEventListener('message', handleMessage);
-        reject(new Error('Sign-in cancelled'));
+        reject(new Error('Sign-in canceled'));
       }
     }, 500);
   });

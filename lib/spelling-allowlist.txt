@@ -1,0 +1,7 @@
+# Words the American-spelling guard (lib/spelling.test.ts) must not flag.
+# One lowercase word per line. Add a word only when it is correct American English
+# or a third-party/vendor spelling we cannot change.
+optimism
+optimist
+optimistic
+optimistically
